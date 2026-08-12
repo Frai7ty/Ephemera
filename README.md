@@ -1,0 +1,19 @@
+# Ephemera
+color0 =      '#0e0e0e' -- Default Background
+color1 =      '#18181a' -- Lighter Background (Used for status bars, line number and folding marks)
+color2 =      '#303237' -- Selection Background
+color3 =      '#757a8a' -- Comments, Invisibles, Line Highlighting
+color4 =      '#abb2cb' -- Dark Foreground (Used for status bars)
+color5 =      '#bdc5e0' -- Default Foreground, Caret, Delimiters, Operators
+color6 =      '#0e0e0e' -- Light Foreground (Not often used)
+color7 =      '#cdd6f4' -- Light Background (Not often used)
+color8 =      '#82cfff' -- Variables, XML Tags, Markup Link Text, Markup Lists, Diff Deleted
+color9 =      '#e37e4f' -- Integers, Boolean, Constants, XML Attributes, Markup Link Url
+color10 =     '#e6bc5b' -- base0A - Classes, Markup Bold, Search Text Background
+color11 =     '#be95ff' -- base0B - Strings, Inherited Class, Markup Code, Diff Inserted
+color12 =     '#33b1ff' -- base0C - Support, Regular Expressions, Escape Characters, Markup Quotes
+color13 =     '#3ddbd9' -- base0D - Functions, Methods, Attribute IDs, Headings
+color14 =     '#08bdba' -- base0E - Keywords, Storage, Selector, Markup Italic, Diff Changed
+color15 =     '#ee5396' -- base0F - Deprecated, Opening/Closing Embedded Language Tags, e.g. <?php ?>
+color16 =     '#42be65' -- Debug, Affermitive, 
+color17 =     '#361c28' -- Purple
